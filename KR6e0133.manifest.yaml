@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6e0133/v1
+canonical_location: https://kanripo.org/bkk/KR6e0133/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 法界觀披雲集
+  identifiers:
+    alt_id:
+    - X58n1014
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X58/X58n1014.xml
+    old_id: X58n1014
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0133_000.yaml, hash: 'sha256:ecb8e5fe0a1ad45558f53b1031a6c3b1deb6917b7240842bdb7f3ce764560c5a'}
+  - {seq: 1, filename: KR6e0133_001.yaml, hash: 'sha256:8116457533ce33b0ea5b0ddb757ae4591dd4ba068256069fde052e04d7938afa'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6e0133_001.markers.yaml, hash: 'sha256:6e25fe47fcf0b366a8fc8edc8826e8af277daff526434f9d939fc66dfe20e0f1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6e0133_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 1468
+  label: 法界觀披雲集
+  type: juan
+  level: 1
+hash: sha256:8ad90697ac740c1478daae46bd11c7e308e0f055fe5448529217a896c13ac6f3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: X

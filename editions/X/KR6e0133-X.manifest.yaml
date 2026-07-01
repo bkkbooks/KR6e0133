@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6e0133/X/v1
+canonical_location: https://kanripo.org/bkk/KR6e0133/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 法界觀披雲集
+  identifiers:
+    krp: KR6e0133
+    cbeta: X58n1014
+    cbeta_old_id: X58n1014
+    authorityid: CA0000919
+    json_key: X1014
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X58/X58n1014.xml
+    old_id: X58n1014
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0133_000-X.yaml, hash: 'sha256:ecb8e5fe0a1ad45558f53b1031a6c3b1deb6917b7240842bdb7f3ce764560c5a'}
+  - {seq: 1, filename: KR6e0133_001-X.yaml, hash: 'sha256:755c54622ecfdab0f6a462b84633e25664b8dec2abb81fe4da6ab3f3f482fc41'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0133_000-X.markers.yaml, hash: 'sha256:792a78eb52ed092b119dcad9b67897f9a020835616474448760a11f4fa411a71'}
+  - {seq: 1, role: markers, filename: assets/KR6e0133_001-X.markers.yaml, hash: 'sha256:02255a5cd31abccda303c24edb12c8c401ef45038eda9651b57e60985a35a4b1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6e0133_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 1468
+  label: 法界觀披雲集
+  type: juan
+  level: 1
+hash: sha256:cbb19c1d0544469f9736486c3a2b391dd49cae97923b82d89a3931cc7cf35472
