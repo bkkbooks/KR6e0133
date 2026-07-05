@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6e0133_000.yaml, hash: 'sha256:ecb8e5fe0a1ad45558f53b1031a6c3b1deb6917b7240842bdb7f3ce764560c5a'}
-  - {seq: 1, filename: KR6e0133_001.yaml, hash: 'sha256:8116457533ce33b0ea5b0ddb757ae4591dd4ba068256069fde052e04d7938afa'}
+  - {seq: 1, filename: KR6e0133_001.yaml, hash: 'sha256:755c54622ecfdab0f6a462b84633e25664b8dec2abb81fe4da6ab3f3f482fc41'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6e0133_001.markers.yaml, hash: 'sha256:6e25fe47fcf0b366a8fc8edc8826e8af277daff526434f9d939fc66dfe20e0f1'}
+  - {seq: 0, role: markers, filename: assets/KR6e0133_000.markers.yaml, hash: 'sha256:256cb029a8d8103d1b3b0a7d2207e0995fea9905d21529fc082b4a49248216b5'}
+  - {seq: 1, role: markers, filename: assets/KR6e0133_001.markers.yaml, hash: 'sha256:d350fad958228009f8033ae75ce8c3188a2099a3c1b6c650dd5c8ee234562109'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,9 +32,6 @@ table_of_contents:
   label: 法界觀披雲集
   type: juan
   level: 1
-hash: sha256:8ad90697ac740c1478daae46bd11c7e308e0f055fe5448529217a896c13ac6f3
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f1ae6f0a36fb7ddbe7382fc3a091b68c8f8e8ee9d508ff0fea097ba363dc3c6f
 editions:
 - short: X
